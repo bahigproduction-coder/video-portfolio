@@ -295,11 +295,7 @@ header.masthead{
   padding-left: 16px;
   padding-right: 16px;
 }
-/* Instagram reel embeds */
-#vertical-work .instagram-media.ig-reel{
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 400px !important;
-  margin: 8px auto !important;
-  border-radius: 12px !important;
-}
+/* Vertical (9:16) video modal */
+.ratio-9x16{ --bs-aspect-ratio: calc(16 / 9 * 100%); }
+.modal-dialog.modal-vertical{ max-width: min(420px, calc((100vh - 140px) * 9 / 16)); }
+#videoModalVideo{ width:100%; height:100%; object-fit:contain; }
